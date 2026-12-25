@@ -21,6 +21,23 @@
 @@||challenge.spotify.com^$important,document
 @@||localhost^$important,document
 @@||drive.google.com^$important,document
+@@||claude.ai^$important,document
+@@||biz.utransfer.com^$important,document
+@@||127.0.0.1^$important,document
+@@||www.mobilians.co.kr^$important,document
+@@||biz.finshot.com^$important,document
+@@||payple.kr^$important,document
+@@||www.moinbizplus.com^$important,document
+@@||www.startbiz.go.kr^$important,document
+@@||discord.com^$important,document
+@@||www.sgic.co.kr^$important,document
+@@||clients.masspay.io^$important,document
+@@||dev.clients.masspay.io^$important,document
+@@||cs.masspay.io^$important,document
+@@||www.payoneer.com^$important,document
+@@||payoneer.custhelp.com^$important,document
+@@||login.payoneer.com^$important,document
+@@||account.payoneer.com^$important,document
 ! [OX_WebGame] cloudflared가 이 PC의 게임에 접속할 때만 필터링 제외
 @@127.0.0.1$network,app=cloudflared.exe
 
